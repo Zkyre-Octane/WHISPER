@@ -2,9 +2,9 @@
   <img src="https://github.com/Zkyre-Octane/RavenOS-Whisper/blob/main/assets/Logo/RavenOS-WHISPER_Logo.png">
 </p>
 
-# RavenOS-Whisper
+# Whisper
 
-RavenOS Whisper is a minimal controller-oriented variant of RavenOS.
+Whisper is a minimal controller-oriented variant of RavenOS.
 This build extracts core functions, libraries, and hardware abstractions from RavenOS Umbra
 and adapts them for an ESP-NOW based transmission system.
 
